@@ -1,0 +1,16 @@
+candidates.txt
+scan-52.json
+scan-52.log
+rl_run.log
+raenest_login.log
+video/_narr.txt
+video/seg*.wav
+video/gap.wav
+video/narration.wav
+video/frame*.png
+video/concat.txt
+video/audio.txt
+video/test.wav
+video/shot-*.jpg
+video/s2-*.jpg
+__pycache__/

@@ -1,0 +1,28 @@
+rpc               https://api.mainnet-beta.solana.com  (2 endpoints used, 1 rejected)
+new-account rent  754475 lamports (0.000754475 SOL) - older accounts hold more and that is what gets refunded
+wallets           13
+
+wallet                                         accs  empty     held SOL   reclaim SOL
+9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM   3211     58  6.528334364   0.129051317  <-- empty ATAs
+2UCypCHnasHCKq56kraRTr61PSzBAAZzr9N51MHWkBww      0      0            0             0
+2WwWyDaG9YzBMHZQp4NwBq4zepaUXihp7igNdRtMvPLn      0      0            0             0
+2ojsaviEyuxBCDTLZu1TnEb97dKxLPkJUfp4MiCLuZdC      0      0            0             0
+36vn8QWyYWYDXYVrvBDBN32bVeAQdWJstz5swfPhGApW      0      0            0             0
+3gkSLDXcTtLrKXXGMJB5SayEVzr8jBQ9eoTdVWmDKkke      0      0            0             0
+4P9iHzAgp1LhYcieezf1DsAuqtVqZaeBUPYzHfhZXp7V      0      0            0             0
+4UcaAAH5BZVYPGNuS4t4TuMS4oDYczFhHshsUicQksxs      0      0            0             0
+4eV46EHsvai6xEgkDXNXEPMkUu4US4NpJgYD6dBz8oHQ      0      0            0             0
+5HctBgdfREKwrJajqdvv7jatzF6qcWSLiNP4YChJP793      0      0            0             0
+5VsJExQWiGEDpDW6ahmCX4YuXGU2EB3QeXDSRGwUSt1M      0      0            0             0
+5bGFN94EJVCRxxKbkBWMZto7WXgc9VvS4uuS6ABkNxo1      0      0            0             0
+5kn7idwPAGnB2uhzdXvqCabQcJp7CJQTgpkjrtGyTMqY      0      0            0             0
+
+token accounts    3211
+empty accounts    58
+rent locked       6.528334364 SOL
+reclaimable       0.129051317 SOL
+avg deposit       2225022 lamports per empty account
+close plan        8 tx, fee 0.00004 SOL, net 0.129011317 SOL
+rpc               53 calls, 26 retried, 26 throttled, 262.06s wall
+rejected rpc      https://solana.api.onfinality.io/public  (http 429)
+json              scan-demo.json
