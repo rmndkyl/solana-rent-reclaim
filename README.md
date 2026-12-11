@@ -42,7 +42,7 @@ rent locked       6.528334364 SOL
 reclaimable       0.129051317 SOL
 avg deposit       2225022 lamports per empty account
 close plan        8 tx, fee 0.00004 SOL, net 0.129011317 SOL
-rpc               29 calls, 2 retried, 2 throttled, 32.22s wall
+rpc               28 calls, 1 retried, 1 throttled, 28.13s wall
 ```
 
 The control wallet in that run is a public, high-activity address. Twelve of my
@@ -65,7 +65,7 @@ Three bugs came out of that measurement:
 
 1. **Parallelism made it slower.** Six worker threads spent most of their time
    inside a cooldown, so a 13-wallet scan took 252 s. Sequential with a token
-   bucket is 32 s.
+   bucket is under 30 s.
 2. **Endpoint rotation made it slower too.** Rotating between a fast endpoint and
    a flaky one means half the calls pay the flaky one's retries. The client is
    now sticky on the fastest validated endpoint and only fails over after a
